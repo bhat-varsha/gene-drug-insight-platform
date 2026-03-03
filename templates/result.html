@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gene Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Results for Gene: {{ gene }}</h2>
+
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+
+    {% if gene_data %}
+
+        <h3>Gene Information</h3>
+        <p><strong>Name:</strong> {{ gene_data.name }}</p>
+        <p><strong>Description:</strong> {{ gene_data.description }}</p>
+        <p><strong>Chromosome:</strong> {{ gene_data.chromosome }}</p>
+        <p><strong>Organism:</strong> {{ gene_data.organism }}</p>
+
+        <hr>
+
+        <h3>Associated Drugs</h3>
+
+        {% if drugs %}
+            <ul>
+            {% for drug in drugs %}
+                <li>
+                    <strong>{{ drug.drug_name }}</strong>
+                    ({{ drug.drug_type }}) - {{ drug.indication }}
+                </li>
+            {% endfor %}
+            </ul>
+        {% else %}
+            <p>No associated drugs found.</p>
+        {% endif %}
+
+        <hr>
+
+        {% if summary %}
+            <h3>AI-Generated Clinical Insight</h3>
+            <p>{{ summary }}</p>
+        {% endif %}
+
+    {% else %}
+        <p>No human gene found.</p>
+    {% endif %}
+
+    <br>
+    <a href="/">Go Back</a>
+
+</div>
+
+</body>
+</html>

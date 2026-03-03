@@ -1,0 +1,7 @@
+gene_name,drug_name,drug_type,indication
+BRCA1,Olaparib,PARP inhibitor,Breast cancer
+BRCA2,Olaparib,PARP inhibitor,Breast cancer
+BRCA1,Cisplatin,Chemotherapy,Ovarian cancer
+BRCA2,Talazoparib,PARP inhibitor,Breast cancer
+TP53,Doxorubicin,Chemotherapy,Multiple cancers
+EGFR,Erlotinib,Tyrosine kinase inhibitor,Lung cancer

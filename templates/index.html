@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Drug Repurposing Explorer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+    <h2 style="text-align:center;">🧬 Genomic Drug Intelligence Platform</h2>
+    <h1>AI-Powered Drug Repurposing Explorer</h1>
+    <form action="/analyze" method="POST">
+        <input type="text" name="gene" placeholder="Enter Gene Name (e.g., BRCA1)" required>
+        <button type="submit">Analyze</button>
+    </form>
+</div>
+</body>
+
+</html>
